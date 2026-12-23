@@ -1,72 +1,80 @@
-<h1 align="center">Vansh Goyal</h1>
+## Profile snapshot
 
 <p align="center">
-  <strong>Full-Stack Software Developer</strong><br>
-  Calgary, Alberta · SAIT Software Development Graduate
+  <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=vansh-goyal2112"><img src="https://www.gitskins.com/api/section/hero?username=vansh-goyal2112&amp;theme=github-dark&amp;avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F220985336%3Fu%3Df16d3d0f83ec7a742cf5dcdf8f0e3c77dcd5f34c%26v%3D4" alt="Vansh Goyal's GitHub profile banner" /></a>
 </p>
 
-[![Cartoon robot Vansh welcomes visitors and introduces Learning Journey and SIGNOVA.](assets/vansh-robot-welcome.gif)](#featured-projects)
+**Vansh Goyal** · Full-Stack Software Developer · Calgary, Alberta
+
+## About
+
+Hi, I’m Vansh, a Software Development graduate from SAIT. I like building features from the screen a user sees all the way through to the API and database that make them work.
+
+For my capstone, I built account registration and guardian consent for a youth programs app. I also helped build SIGNOVA, where testing my code meant watching how each finger on a robotic hand actually moved. Working at the SAIT International Centre has taught me how to ask better questions and explain technical or unfamiliar steps clearly.
+
+**Open to** early-career software engineering, full-stack, and backend roles.
+
+## Proof at a glance
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/vansh-goyal-885580388"><img src="https://img.shields.io/badge/LinkedIn-372455?style=flat-square&amp;logo=linkedin&amp;logoColor=EDE9FE" alt="Connect with Vansh on LinkedIn"></a>
-  <a href="https://github.com/vansh-goyal2112?tab=repositories"><img src="https://img.shields.io/badge/Repositories-171022?style=flat-square&amp;logo=github&amp;logoColor=EDE9FE" alt="Browse Vansh's GitHub repositories"></a>
+  <img src="https://www.gitskins.com/api/section/stats?username=vansh-goyal2112&amp;theme=github-dark&amp;avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F220985336%3Fu%3Df16d3d0f83ec7a742cf5dcdf8f0e3c77dcd5f34c%26v%3D4" alt="Vansh's GitHub activity" />
 </p>
 
-## About me
+- **135 SAIT program records** refreshed in a catalogue import I verified for Learning Journey.
+- **84 test cases** covered in a team test report I contributed to for the capstone.
+- **5 servos** calibrated and tested for SIGNOVA’s robotic hand.
 
-I’m a Calgary-based developer who likes following a feature all the way through the interface, API, and database. My SAIT capstone taught me how much thought goes into a simple sign-up screen when a parent or guardian also needs to approve the account. On SIGNOVA, debugging meant checking what the software sent and watching how each finger of a robotic hand actually moved.
+## Core toolkit
 
-I’m open to early-career full-stack, backend, and software engineering roles.
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stack?username=vansh-goyal2112&amp;theme=github-dark&amp;avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F220985336%3Fu%3Df16d3d0f83ec7a742cf5dcdf8f0e3c77dcd5f34c%26v%3D4" alt="Vansh's GitHub tech stack" />
+</p>
 
-## Featured projects
+| Area | Tools I use |
+| --- | --- |
+| Languages | Python, SQL, Java, JavaScript, TypeScript |
+| Front end | React, Next.js, HTML, CSS, Tailwind CSS |
+| Back end | Node.js, Express, Flask, FastAPI, REST APIs |
+| Data and authentication | MySQL, MongoDB, Azure Cosmos DB, Firebase Authentication |
+| Testing and deployment | Git, GitHub Actions, Docker, Azure Container Apps, Postman, JMeter |
+
+## Selected work
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/projects?username=vansh-goyal2112&amp;theme=github-dark&amp;avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F220985336%3Fu%3Df16d3d0f83ec7a742cf5dcdf8f0e3c77dcd5f34c%26v%3D4" alt="Vansh's featured GitHub projects" />
+</p>
 
 ### [Learning Journey](https://github.com/vansh-goyal2112/Youth-Initiative)
 
-A web app our team built for SAIT Youth Initiatives so students could discover programs and track their participation.
+A web app that helps students explore SAIT youth programs and track their participation. I built registration, guardian consent, account activation, and recovery. I also improved how the app ranks and explains program recommendations.
 
-- Built the registration flow from guardian approval through account activation, plus account recovery.
-- Refined recommendation ranking and explanations based on client feedback. Verified a catalogue import covering **135 SAIT programs**.
-
-`Next.js` · `TypeScript` · `Firebase Authentication` · `Azure Cosmos DB` · `Azure Container Apps`
+`Next.js` · `TypeScript` · `Firebase Authentication` · `Azure Cosmos DB`
 
 ### [SIGNOVA](https://github.com/vansh-goyal2112/Signova)
 
-A speech-to-motion prototype that connects a microphone to a robotic hand.
+An accessibility prototype that turns spoken input into movement on a robotic hand. I helped connect speech recognition to the hand’s controls, then tested individual and combined finger movements.
 
-- Helped connect Whisper speech recognition to a Python FastAPI bridge running on a Raspberry Pi.
-- Calibrated **five servos** and tested individual and combined movements to get a repeatable rest position.
-
-`Python` · `FastAPI` · `Whisper` · `Raspberry Pi` · `PCA9685`
+`Python` · `Whisper` · `FastAPI` · `Raspberry Pi`
 
 ### Appointment Scheduler
 
-A Python desktop app for entering and looking up appointment records. I wrote the MySQL queries and added form checks before saving data.
+A desktop app for entering and looking up appointments. I wrote the SQL queries and added input checks before records were saved.
 
 `Python` · `Tkinter` · `MySQL`
-
-## Tech stack
-
-| Area | Tools I've used |
-| --- | --- |
-| Languages | Python, Java, SQL, TypeScript, JavaScript |
-| Front end | React, Next.js, HTML, CSS, Tailwind CSS |
-| Back end | Node.js, Express, FastAPI, Flask, REST APIs |
-| Data and auth | MySQL, MongoDB, Azure Cosmos DB, Firebase Authentication |
-| Testing and deployment | Git, GitHub Actions, Docker, Azure Container Apps, Postman, JMeter |
 
 ## Experience
 
 - **Full-Stack Developer Intern · P3R Institute** — Built and maintained a React website backed by Express REST APIs and MongoDB.
-- **Full-Stack Developer · SAIT Youth Initiatives Capstone** — Built account workflows and contributed to a team report covering **84 software test cases**.
+- **Full-Stack Developer · SAIT Youth Initiatives Capstone** — Built account workflows, improved recommendations, and helped document and retest software defects.
 - **Office Assistant · SAIT International Centre** — Triage student inquiries in Freshdesk and coordinate referrals with campus teams.
-- **President · SAIT Indian Students Association** — Coordinated volunteers and organized student events with campus partners.
+- **President · SAIT Indian Students Association** — Coordinated volunteers and worked with campus partners to organize student events.
 
-<details>
-<summary>GitHub activity</summary>
-<br>
+## Let’s connect
+
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/stats?username=vansh-goyal2112&amp;theme=github-dark" alt="GitHub activity for vansh-goyal2112">
+  <img src="https://www.gitskins.com/api/section/social?username=vansh-goyal2112&amp;theme=github-dark&amp;avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F220985336%3Fu%3Df16d3d0f83ec7a742cf5dcdf8f0e3c77dcd5f34c%26v%3D4" alt="Vansh's social links" />
 </p>
-</details>
 
-<p align="center"><sub>Activity card by <a href="https://www.gitskins.com/readme-generator?template=community-student-hiring-k91x">GitSkins</a> · Student Hiring template by <a href="https://www.gitskins.com/creators/Mgeorgievska">@Mgeorgievska</a></sub></p>
+[LinkedIn](https://www.linkedin.com/in/vansh-goyal-885580388) · [GitHub](https://github.com/vansh-goyal2112)
+
+<p align="center"><sub>Vansh Goyal · <a href="https://www.gitskins.com/readme-generator?template=community-student-hiring-k91x">student hiring</a> template by <a href="https://www.gitskins.com/creators/Mgeorgievska">@Mgeorgievska</a>, a remix of <a href="https://www.gitskins.com/readme-generator?template=recruiter">Recruiter-ready</a> by GitSkins · generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=vansh-goyal2112">GitSkins</a></sub></p>
